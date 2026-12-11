@@ -141,7 +141,7 @@
   </div>
 
   <!-- Parahyangan Prayer Modal -->
-  <div id="prayer-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 p-4 backdrop-blur-sm">
+  <div id="prayer-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-slate-950/85 p-4 backdrop-blur-sm">
     <div class="pixel-panel-gold w-full max-w-lg p-6 text-center prose-readable">
       <div class="inline-flex items-center gap-2 px-3 py-1 bg-amber-500/20 border border-amber-400/50 text-amber-300 text-xs font-bold mb-3">
         🙏 PILAR PARAHYANGAN · DOA PEMBUKA LMS
@@ -2305,23 +2305,7 @@
     ];
 
     // 16 Peer Students across 7 Classes (VIII A - VIII G) invited by the same teacher (I Gusti Made Yoga Prastyo)
-    const PEER_STUDENTS_7_CLASSES = [
-      { id: 'p1',  name: 'Kadek Bagus Pratama',    kelas: 'VIII B', xp: 1380, readPct: 100, avgQuiz: 95, summative: 100, thk: {p:6,w:6,l:3}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p2',  name: 'Ni Putu Sintya Dewi',    kelas: 'VIII C', xp: 1240, readPct: 100, avgQuiz: 92, summative: 95,  thk: {p:5,w:5,l:3}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p3',  name: 'I Gusti Ngurah Yoga',    kelas: 'VIII E', xp: 1120, readPct: 95,  avgQuiz: 90, summative: 86,  thk: {p:5,w:4,l:3}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p4',  name: 'I Putu Arya Wiguna',     kelas: 'VIII A', xp: 980,  readPct: 90,  avgQuiz: 88, summative: 86,  thk: {p:4,w:5,l:2}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p5',  name: 'Ni Wayan Kirana Putri',  kelas: 'VIII D', xp: 860,  readPct: 86,  avgQuiz: 85, summative: 0,   thk: {p:4,w:4,l:2}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p6',  name: 'I Made Surya Mahendra',  kelas: 'VIII F', xp: 790,  readPct: 82,  avgQuiz: 84, summative: 0,   thk: {p:4,w:3,l:2}, atpDone: ['atp1','atp2','atp3','atp4','atp5','atp6'] },
-      { id: 'p7',  name: 'Ni Komang Tri Lestari',  kelas: 'VIII G', xp: 710,  readPct: 78,  avgQuiz: 82, summative: 0,   thk: {p:3,w:4,l:2}, atpDone: ['atp1','atp2','atp3','atp4','atp5'] },
-      { id: 'p8',  name: 'I Ketut Darma Putra',    kelas: 'VIII C', xp: 640,  readPct: 75,  avgQuiz: 80, summative: 0,   thk: {p:3,w:3,l:2}, atpDone: ['atp1','atp2','atp3','atp4','atp5'] },
-      { id: 'p9',  name: 'Ni Luh Sari Dewi',       kelas: 'VIII B', xp: 580,  readPct: 70,  avgQuiz: 79, summative: 0,   thk: {p:3,w:4,l:2}, atpDone: ['atp1','atp2','atp3','atp4'] },
-      { id: 'p10', name: 'I Gede Rama Saputra',    kelas: 'VIII E', xp: 510,  readPct: 65,  avgQuiz: 78, summative: 0,   thk: {p:3,w:2,l:2}, atpDone: ['atp1','atp2','atp3','atp4'] },
-      { id: 'p11', name: 'Ni Kadek Melani',        kelas: 'VIII D', xp: 450,  readPct: 58,  avgQuiz: 76, summative: 0,   thk: {p:2,w:3,l:1}, atpDone: ['atp1','atp2','atp3'] },
-      { id: 'p12', name: 'I Nyoman Adi Wibawa',    kelas: 'VIII F', xp: 390,  readPct: 52,  avgQuiz: 75, summative: 0,   thk: {p:2,w:2,l:2}, atpDone: ['atp1','atp2','atp3'] },
-      { id: 'p13', name: 'Ni Luh Putu Nadia',      kelas: 'VIII G', xp: 320,  readPct: 48,  avgQuiz: 74, summative: 0,   thk: {p:2,w:2,l:1}, atpDone: ['atp1','atp2'] },
-      { id: 'p14', name: 'I Wayan Bayu Pratama',   kelas: 'VIII A', xp: 240,  readPct: 40,  avgQuiz: 72, summative: 0,   thk: {p:2,w:1,l:1}, atpDone: ['atp1','atp2'] },
-      { id: 'p15', name: 'Komang Intan Lestari',   kelas: 'VIII B', xp: 160,  readPct: 30,  avgQuiz: 70, summative: 0,   thk: {p:1,w:1,l:1}, atpDone: ['atp1'] }
-    ];
+    const PEER_STUDENTS_7_CLASSES = [];
 
     const SYSTEM_ACCOUNTS = {
       teacher: { id: '2311011010', pass: 'guru123', name: 'I Gusti Made Yoga Prastyo', kelas: 'Guru PAH', role: 'teacher' },
@@ -2332,7 +2316,7 @@
     // =========================================================================
     // 3. STATE MANAGEMENT
     // =========================================================================
-    const STORAGE_KEY = 'acharya_wedaquest_v4';
+    const STORAGE_KEY = 'acharya_wedaquest_v5';
 
     function defaultStudentProgress() {
       return {
@@ -2378,8 +2362,8 @@
         registeredUsers: [],
         studentProfiles: {}, // key: "nama_lower__kelas" -> saved student progress (never lost on logout!)
         inviteCodes: [
-          { code: 'WEDA-8A01', tenantId: '2311011010', teacherName: 'I Gusti Made Yoga Prastyo', kelas: 'VIII A', label: 'Kelas Wedangga VIII A', active: true, usedCount: 2 },
-          { code: 'THK-8B02',  tenantId: '2311011010', teacherName: 'I Gusti Made Yoga Prastyo', kelas: 'VIII B', label: 'Kelas Wedangga VIII B', active: true, usedCount: 3 }
+          { code: 'WEDA-8A01', tenantId: '2311011010', teacherName: 'I Gusti Made Yoga Prastyo', kelas: 'VIII A', label: 'Kelas Wedangga VIII A', active: true, usedCount: 0 },
+          { code: 'THK-8B02',  tenantId: '2311011010', teacherName: 'I Gusti Made Yoga Prastyo', kelas: 'VIII B', label: 'Kelas Wedangga VIII B', active: true, usedCount: 0 }
         ],
         customModules: [], customMissions: [], publicPustaka: [],
         customAtpSteps: [],
@@ -2412,9 +2396,7 @@
             { ip: '185.220.101.44', type: 'blacklist', note: 'Blokir otomatis (serangan brute-force /wp-admin)' }
           ],
           sessions: [
-            { id: 'ses_1', user: 'I Gusti Made Yoga Prastyo', role: 'Super Admin', device: 'Chrome Desktop · Bali', ip: '103.147.22.18', active: true, isCurrent: true },
-            { id: 'ses_2', user: 'I Putu Arya Wiguna', role: 'Siswa (VIII A)', device: 'Android Mobile · Denpasar', ip: '114.122.41.90', active: true, isCurrent: false },
-            { id: 'ses_3', user: 'Ni Luh Sari Dewi', role: 'Siswa (VIII B)', device: 'Safari iPad · Gianyar', ip: '182.1.88.14', active: true, isCurrent: false }
+            { id: 'ses_1', user: 'I Gusti Made Yoga Prastyo', role: 'Super Admin', device: 'Chrome Desktop · Bali', ip: '103.147.22.18', active: true, isCurrent: true }
           ],
           errorLogs: [
             { time: '22:10', level: 'INFO',  src: 'AuthRouter', msg: 'Blocked automated bot probe to /wp-admin from 185.220.101.44' },
@@ -4012,6 +3994,7 @@
       const top15 = pool.slice(0, 15);
 
       const medals = ['data:image/webp;base64,UklGRsIDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSEkAAAABDzD/ERGCUWxbbX768ktASqTxpSEFCVn20DsCIvo/AdAgbTESU2iTKCafQIkSBR7MOXmInIn4r94JlFJqqOpVSkGZPXQqxaCHAFZQOCBSAwAAkBcAnQEqMAAwAD4xFolDoiEhE5wFJCADBLYWf+GybaFof13efe+HDRVjrt3UA8wHQl9AD9gOsr9ADyvv23+Er9wfSNu2v6J+JP7M9l55Y9Islo82/HnRG/0DHYf4z8ZtUT/tn5VfxraCf5X/mf0A/wH8z9/L+A/KP+k+zj57/x/5GfQP/Fv5H/hPy4/tn//8Ff7M+w7+sC6dLfSWmTrXHit1Jgq182X9HzS/bjpPPMyHFjtTQtWbUt9JPs5CvVSpE10Uk8AA/v/+r8A514vz09I8Pjmp2ipIz6n4194DfpobiGSSNRaYHcocSeZQQ0inT8dlax77gt4OyjVSwcvk7Ki83y0udybgtvbezekFbSykgzDlB5ntkG7wUCBIAvxZ/H2h+7nwuW58VDkkYd5i94umJ0nfp3xW5JfCSrgNZIJ8Bg73Y3PYRemJF/33YNY4Y4FmSzuf+WoZNyTxns0ghT//Ns2e79+ZOypwKokbUgjhMB+Cqn/26a6kQ69WWTMyN7s0QIkPPbFzGHGkaRCdTZ8NFmnNkXaMgnhIHKMPmBqfEyC24l+YpTS+bIi2tV/8zh49Vd6/Py2Gp/91hzecvX2Dx/Gl4Juhxp03aahGAbPYhoWv3RESImoVuCPBtwLH773KmDrLU6po7ji95mcAtMv9S40E+SOlT25wAsna805HR2gCItKx/mq+Wt5gVZtzoH7YYK1ItWQWcmYkeaAl/UDGjofNSCNmaDetZtVEIi66M3a/ad/XZQUj5ptyEq0PTubo3QWNhK7FRwslJU3O0drZsWEeJmWH8b9yX/ogKQNENvq6qoE1x9qLjnU4/DoqP6lO+8gv6mhTDlJkEXTCWimQdJuk5vI2ZXazwv6iJlAwKU8ZMFHSROP4j2VqdSl720lVx4/FMvh1S8hYyS3/PbbTE6JPSw+a/jxZGjShq0uIZkZCTa6gf5yW4eNxPoy6Pi3t/6u99T+ffCpshWJBYY9p+IJ2OUHNwSQRvDsjom/4bhDNaXXBaFcaGvav5gj/3qdB5+NbMgigop6gRlP/GjJGSMkR+gSGwGwwwHXQCyoMJkNOsica1genHav+wRKMTGAj5STw1c6dYWIN1X/AkYry88i4c9i6SdpPCRrG4QAAAA==', 'data:image/webp;base64,UklGRnYDAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSEkAAAABDzD/ERGCUWxbbX768ktASqTxpSEFCVn20DsCIvo/AdAgbTESU2iTKCafQIkSBR7MOXmInIn4r94JlFJqqOpVSkGZPXQqxaCHAFZQOCAGAwAA8BMAnQEqMAAwAD4xGIpDoiGhEcUAIAMEsoBl65S8Tuo21vPgaZFz7fsp4AB1tfyv8Zuq88A+wGTceZ/kB5me2x/IfJN/538gNUT/rn5YbIj/Jf7r+WP9y+ED+V/E313fPX+X/I76B/4x/IP7f+W399///hA9A39XlcVz++2Ba39BGQAyXvelv6PmM4Mk92gvxhxSPrEwytn4p4VircFQo0V8tBnwLTIAAP7/9X4CFBRLt3vG4hPOyY1HA+8rGcD7BloaU4dSI6A4Iw+UB+xRpeVKNYT2P6l9r3u6bqAhfGulG0RptIO+fUh8vAqfjjp30pWEOAa8f/HiRqsNVtE2OOtQ0dEXj3hBRz5C9ruL3hveb/IuU76vIAV+CQ/3vzLn5Ql/jRIYG+jdM/2BbasDZPp0Ch1DgzX0EnA8qwukEw//MU1OxLqudxUeqJkstDtxyVtcKxv/r+0OnLIMhMqtmZq/0FuRq+9BVq3/6TjzmYr2W0O/0MNt8p7zoyJCkQJZ4/MR/qMg0QUdORK3/ApXASAHwD1G66jjolWyq8EX2W/94TVnhm+XW2maTeMnGCoCD7HFWdP9TRZTWnHgQCJSgf05jw9d3XjzSvMk7EThC61bdfXYwRNAjrfEXv+xbYnGWnD1jeShnUmMFqfBDehPxRB37LzVhZRsX81DLLraRdW6CVqZD+/GPc9y502ODchkQaivo0J7r4vQe47yDRr0XFNnHWMlQFZcbMaNyNUnxLQ2yy8o/d3to+rqJedUcPu3xQfMK//myDQXWWu3zUwcJfNSQ9PtBbTC2ky1v9a1cjD3wFZaZeN+B1/fTB9Dm5QID21FhhKcINeVfsJ/MipkBfTcJ4NT+Le3/tJc2fmAiaOpxGLOBUF0alYKy075tds4UyilzX57fscDUOiSUfQSvbfQ9lneBMIRohngQ6sSxWsIYFCdRNEMScCjWKiLh9ZqH7P7OSPjzP6UbyJrRss4+nFaQg+WKuh1CvdOIhVExgGt4+OwCiNKaQflJ/91lFGiGY//AAAA', 'data:image/webp;base64,UklGRo4DAABXRUJQVlA4WAoAAAAQAAAALwAALwAAQUxQSEkAAAABDzD/ERGCUWxbbX768ktASqTxpSEFCVn20DsCIvo/AdAgbTESU2iTKCafQIkSBR7MOXmInIn4r94JlFJqqOpVSkGZPXQqxaCHAFZQOCAeAwAA8BQAnQEqMAAwAD4xFolDoiEhE5wFJCADBLEAZkXG3VsKRDFOr2wHmA3QDpHvQA6Uv9vvRVu1/67+LnPN+sGSd+wfjvoiv65jsv8L+SviAcYB/gNYI/j3+Z/Kr/Ae9n/C/k7/QPZx8s/7v3Bv45/Iv8p/aP27/wH//8DH7M+xP+vC6dLfRJ9/6/wZlfayFw4ZtjTG7VPzsiFK74YNi82WNeSjcJaA1HDvEfeU+Lb+YxgA/v/+r78TblFN2DWLp9JC+YBggRHiZL9OaE1ICH7Ybr3pggpL+CC7XWkv//QdHPnHD1i2BDEuZ99Qn5uyV3lWcHwpvW9/ovvLcHPvZcNqCrWOLI/KMB7TyachKPzuwOK/BWCk/cv51bKvT/N78526CoDwdCZX0u6UZ5/rC7+9RTdquveGVi3/udATLjsDPAFW9D8ViK5WbmKbv6J1D//lU+wq9Kbn67HeSxLcLcwq/56bBJZr77hp3U/tz0v1Aic0B/vEkBf5j99q8RSxWTkQ4KH4ahOc8r9UyvkD/NOmmnhurt/bF/HPghakPwLyXzX8uUEn/E+sb8S5un+/qMWJfxc2f9bi5vBF/8MGKzftDm/V+/9WiCcyiK08oQq10MnN938wfvG3KmfQY8bac8lOZcKRGfX1u6hwQuxC8D+eOxjGRxeAnOf0tCH8V7wvUjX1caPzHwNneWJY7g0H/4N8VFGH4Dl2JrrnVbcGUEE7vRHxcCm7QSswKG5X8e9Y0tfpvd0McnOQl/Jg1wGaPlQnqfiS1u64rx/u4axYdM052YyPRNRJzeQufM7rryKr8yMTSbTQ7AulaX+F7K21ke9LD1uZBvQRLk0w9obX6Y1EnSFj1PyKBN5D2Dstx6qwDDpTt9qfFbNv7KWsJtgP6AFPj7mlYwm/HVYcvk6Z/CQSPNrucHsDOp4FGfCo54nKoSS/Frf+XfOa59RM1zfEbg/++qGt+W+IstmKMRF0nHOKJSmKAAm+u4HjnrF12Xfiu2eZ49jEjtC/JxtM79Um6opToyWi4eaRHyRPva/luHzcFeZT/5P1JgKIHFcQdgAA'];
+      if (!top15.length) { document.getElementById('leaderboard-tbody').innerHTML = '<tr><td colspan="6" class="py-6 text-center text-xs text-slate-400">Belum ada siswa terdaftar di kelas ini.</td></tr>'; return; }
       document.getElementById('leaderboard-tbody').innerHTML = top15.map((s, idx) => {
         const lv = getLevelInfo(s.xp).current.level;
         const rankCell = idx < 3
@@ -4321,7 +4304,8 @@
       const c = document.getElementById('teacher-atp-chart');
       if (!c || typeof Chart === 'undefined') return;
       const labels = ATP_STEPS.map(a => `ATP ${a.num}`);
-      const values = ATP_STEPS.map(a => Math.round((all.filter(s => s.atpDone.includes(a.id)).length / all.length) * 100));
+      const denom = Math.max(all.length, 1);
+      const values = ATP_STEPS.map(a => all.length ? Math.round((all.filter(s => s.atpDone.includes(a.id)).length / denom) * 100) : 0);
       if (teacherAtpChart) { teacherAtpChart.data.labels = labels; teacherAtpChart.data.datasets[0].data = values; teacherAtpChart.update(); return; }
       teacherAtpChart = new Chart(c, {
         type: 'bar',
@@ -4335,13 +4319,13 @@
       const all = RLS.selectTenantStudents();
       document.getElementById('teacher-kpi-strip').innerHTML = `
         <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Murid (7 Kelas)</div><div class="font-pixel text-sm text-white mt-1">${all.length}</div></div>
-        <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Rata-rata Baca</div><div class="font-pixel text-sm text-sky-300 mt-1">${Math.round(all.reduce((a,s)=>a+s.readPct,0)/all.length)}%</div></div>
-        <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Rata-rata Kuis</div><div class="font-pixel text-sm text-amber-300 mt-1">${Math.round(all.reduce((a,s)=>a+s.avgQuiz,0)/all.length)}%</div></div>
+        <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Rata-rata Baca</div><div class="font-pixel text-sm text-sky-300 mt-1">${all.length ? Math.round(all.reduce((a,s)=>a+s.readPct,0)/all.length) : 0}%</div></div>
+        <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Rata-rata Kuis</div><div class="font-pixel text-sm text-amber-300 mt-1">${all.length ? Math.round(all.reduce((a,s)=>a+s.avgQuiz,0)/all.length) : 0}%</div></div>
         <div class="pixel-panel p-4"><div class="text-xs text-slate-400">Lulus Sumatif</div><div class="font-pixel text-sm text-emerald-300 mt-1">${all.filter(s=>s.summative>=70).length} Murid</div></div>
       `;
 
       const tbody = document.getElementById('teacher-student-tbody');
-      tbody.innerHTML = all.map(s => `
+      tbody.innerHTML = all.length ? all.map(s => `
         <tr class="${s.id===selectedMonitorStudentId?'bg-sky-950/50':'hover:bg-slate-800/40'}">
           <td class="py-2 pr-2 font-bold ${s.isLive?'text-amber-300':'text-white'}">${s.name} ${s.isLive?'<span class="text-[9px] bg-amber-400 text-slate-950 px-1">LIVE</span>':''}</td>
           <td class="py-2 px-2 text-sky-300">${s.kelas}</td>
@@ -4351,28 +4335,27 @@
           <td class="py-2 px-2 font-bold text-amber-300">${s.atpDone.length}/6</td>
           <td class="py-2 pl-2 text-right"><button data-insp="${s.id}" class="rpg-btn bg-slate-800 text-slate-200 px-2 py-1 text-[9px]">DETAIL</button></td>
         </tr>
-      `).join('');
+      `).join('') : '<tr><td colspan="7" class="py-6 text-center text-xs text-slate-400">Belum ada siswa yang bergabung. Bagikan kode undangan kelas agar data siswa muncul di sini.</td></tr>';
       tbody.querySelectorAll('[data-insp]').forEach(b => b.addEventListener('click', () => { SFX.click(); selectedMonitorStudentId = b.dataset.insp; renderTeacherDashboard(); }));
       if (currentRole === 'teacher' && currentTeacherTab === 'monitor') renderTeacherChart(all);
 
-      const stu = all.find(x => x.id === selectedMonitorStudentId) || liveStu;
-      document.getElementById('teacher-student-detail').innerHTML = `
+      const stu = all.find(x => x.id === selectedMonitorStudentId) || all[0] || null;
+      const stuPal = stu ? (stu.isLive ? (state.palemahanDone || {}) : (stu.palemahanDone || {})) : {};
+      document.getElementById('teacher-student-detail').innerHTML = stu ? `
         <div class="flex flex-wrap justify-between gap-2 border-b border-slate-700 pb-2">
           <div><h4 class="font-pixel-ui text-sm text-amber-300">DETAIL MURID: ${stu.name} (${stu.kelas})</h4><p class="text-xs text-slate-300">XP: ${stu.xp} · Baca: ${stu.readPct}% · Kuis: ${stu.avgQuiz}% · Sumatif: ${stu.summative>0?stu.summative+'%':'Belum'}</p></div>
           <span class="text-xs bg-emerald-500/20 border border-emerald-400 text-emerald-300 px-3 py-1 font-bold">${stu.atpDone.length}/6 ATP Tuntas</span>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${ATP_STEPS.map(a => `<div class="text-xs p-2 border ${stu.atpDone.includes(a.id)?'bg-emerald-950/35 border-emerald-400 text-emerald-200':'bg-slate-950 border-slate-800 text-slate-400'}"><strong>${stu.atpDone.includes(a.id)?'✅':'⬜'} ATP ${a.num}:</strong> ${a.atpText}</div>`).join('')}</div>
-        ${stu.isLive ? `
-          <div class="pt-2 border-t border-slate-700 space-y-2">
-            <div class="text-xs font-bold text-emerald-300">🌿 Bukti Foto &amp; Deskripsi Misi Aksi Nyata Tri Hita Karana Siswa:</div>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-              ${Object.values(state.palemahanDone || {}).length
-                ? Object.values(state.palemahanDone).map(p => `<div class="bg-slate-950 border border-emerald-500/40 p-2.5 space-y-1.5">${p.photo ? `<img src="${p.photo}" class="w-full h-24 object-cover border border-slate-700" alt="Bukti" />` : ''}<div class="text-xs font-bold text-emerald-300">${p.title || 'Misi Palemahan'}</div><p class="text-xs text-slate-200">${p.desc || ''}</p></div>`).join('')
-                : '<p class="text-xs text-slate-400 italic">Siswa belum mengunggah bukti foto Misi Tri Hita Karana.</p>'}
-            </div>
+        <div class="pt-2 border-t border-slate-700 space-y-2">
+          <div class="text-xs font-bold text-emerald-300">🌿 Bukti Foto &amp; Deskripsi Misi Aksi Nyata Tri Hita Karana Siswa:</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            ${Object.values(stuPal).length
+              ? Object.values(stuPal).map(p => `<div class="bg-slate-950 border border-emerald-500/40 p-2.5 space-y-1.5">${p.photo ? `<img src="${p.photo}" class="w-full h-24 object-cover border border-slate-700" alt="Bukti" />` : ''}<div class="text-xs font-bold text-emerald-300">${p.title || 'Misi Palemahan'}</div><p class="text-xs text-slate-200">${p.desc || ''}</p></div>`).join('')
+              : '<p class="text-xs text-slate-400 italic">Siswa belum mengunggah bukti foto Misi Tri Hita Karana.</p>'}
           </div>
-        ` : ''}
-      `;
+        </div>
+      ` : '<p class="text-xs text-slate-400 text-center py-4">Belum ada siswa terpilih. Daftar murid asli yang login memakai kode undangan akan tampil di sini beserta bukti foto misinya.</p>';
 
       // Uploaded Custom Modules List
       const upList = document.getElementById('teacher-uploaded-list');
@@ -5042,7 +5025,7 @@
       err.classList.add('hidden');
       state.auth = { id: m.id, tenantId: m.id, name: m.name, role: 'teacher', kelas: m.kelas };
       addAuditLog(`Guru login: ${m.name} (${m.id})`);
-      saveState(); SFX.win(); applyAuthView();
+      saveState(); SFX.win(); applyAuthView(); openPrayerModal();
     }
 
     function performStudentInviteLogin(nameVal, codeVal) {
@@ -5063,7 +5046,7 @@
       state.auth = authObj;
       loadStudentFromProfile(authObj);
       addAuditLog(`Siswa masuk: ${name} (${inv.kelas} · kode ${inv.code})`);
-      saveState(); err.classList.add('hidden'); SFX.win(); applyAuthView();
+      saveState(); err.classList.add('hidden'); SFX.win(); applyAuthView(); openPrayerModal();
       if (isReturning) showToast(`Selamat datang kembali, ${name}! Progres belajarmu dilanjutkan otomatis.`, 'border-sky-400 text-sky-200');
       else showToast(`Berhasil masuk ${inv.kelas}! Selamat belajar, ${name}!`, 'border-emerald-400 text-emerald-200');
     }
@@ -5081,7 +5064,7 @@
     function renderSuperAdminDashboard() {
       const cfg = state.systemConfig || defaultState().systemConfig;
       const allStaff = [SYSTEM_ACCOUNTS.teacher, ...(state.registeredUsers || [])];
-      const allStudents = [getLiveStudentMetrics(), ...PEER_STUDENTS_7_CLASSES];
+      const allStudents = Object.values(state.studentProfiles || {});
 
       const rlsEl = document.getElementById('sa-rls-stats');
       if (rlsEl) rlsEl.textContent = `RLS AKTIF · ${RLS.stats.allowed} DIIZINKAN · ${RLS.stats.denied} DITOLAK`;
@@ -5161,7 +5144,7 @@
       const managedUsers = [
         { ...SYSTEM_ACCOUNTS.teacher, core: true, suspended: false },
         ...(state.registeredUsers || []),
-        ...PEER_STUDENTS_7_CLASSES.slice(0, 4).map(p => ({ id: p.id, name: p.name, role: 'student', kelas: p.kelas, suspended: false, isSample: true }))
+        ...Object.entries(state.studentProfiles || {}).map(([k, p]) => ({ id: k, name: p.name, role: 'student', kelas: p.kelas, suspended: false }))
       ];
       const uTbody = document.getElementById('admin-teacher-list');
       uTbody.innerHTML = managedUsers.map((u, idx) => `
@@ -5324,7 +5307,7 @@
       document.getElementById('login-pass-input').value = '';
       state.auth = { id: adm.id, name: adm.name, role: 'admin', kelas: 'SUPER ADMIN' };
       addAuditLog('Super Admin lolos Verifikasi 2FA dan masuk ke Pusat Kendali.');
-      saveState(); SFX.win(); applyAuthView();
+      saveState(); SFX.win(); applyAuthView(); openPrayerModal();
       showToast('🛡️ Verifikasi 2FA berhasil! Selamat datang, Super Admin!', 'border-rose-400 text-rose-200');
     });
 
@@ -5359,7 +5342,7 @@
       state.registeredUsers.push(u);
       state.auth = { id: u.id, tenantId: u.id, name: u.name, role: 'teacher', kelas: u.kelas };
       addAuditLog(`Guru baru mendaftar: ${u.name} (${u.id})`);
-      saveState(); err.classList.add('hidden'); SFX.win(); applyAuthView();
+      saveState(); err.classList.add('hidden'); SFX.win(); applyAuthView(); openPrayerModal();
       showToast(`Akun Guru berhasil didaftarkan! Selamat datang, ${u.name}!`, 'border-sky-400 text-sky-200');
     });
 
@@ -5422,7 +5405,7 @@
         addAuditLog('Super Admin masuk melalui URL Khusus Non-Standar.');
         saveState(); SFX.win();
         document.getElementById('superadmin-login-screen').classList.add('hidden');
-        applyAuthView();
+        applyAuthView(); openPrayerModal();
       } else {
         addAuditLog(`Percobaan gagal pada URL khusus Super Admin untuk ID "${idv}".`); saveState();
         err.textContent = 'ID Super Admin, kata sandi, atau PIN 2FA tidak cocok.';
@@ -5895,13 +5878,34 @@
 
     // Prayer, Single-Stream BGM, SFX, Reset
     const prayerModal = document.getElementById('prayer-modal'), prayerCheck = document.getElementById('prayer-check'), btnConfirmPrayer = document.getElementById('btn-confirm-prayer');
-    function openPrayerModal() { prayerCheck.checked = false; btnConfirmPrayer.disabled = true; prayerModal.classList.remove('hidden'); prayerModal.classList.add('flex'); }
+    function openPrayerModal() {
+      prayerCheck.checked = false;
+      btnConfirmPrayer.disabled = true;
+      if (!state.auth) {
+        btnConfirmPrayer.textContent = '🙏 OM SWASTYASTU · LANJUTKAN';
+      } else if (!state.prayerDone && state.auth.role === 'student') {
+        btnConfirmPrayer.textContent = '🙏 MULAI BELAJAR (+15 XP · +10 KOIN)';
+      } else {
+        btnConfirmPrayer.textContent = '🙏 LANJUTKAN';
+      }
+      prayerModal.classList.remove('hidden');
+      prayerModal.classList.add('flex');
+    }
     function closePrayerModal() { prayerModal.classList.add('hidden'); prayerModal.classList.remove('flex'); }
     document.getElementById('btn-open-prayer').addEventListener('click', () => { SFX.click(); openPrayerModal(); });
     document.getElementById('btn-quick-prayer').addEventListener('click', () => { SFX.click(); openPrayerModal(); });
     document.getElementById('btn-close-prayer').addEventListener('click', () => { SFX.click(); closePrayerModal(); });
     prayerCheck.addEventListener('change', () => { btnConfirmPrayer.disabled = !prayerCheck.checked; });
-    btnConfirmPrayer.addEventListener('click', () => { closePrayerModal(); SFX.exp(); if (!state.prayerDone) { state.prayerDone = true; state.thk.parahyangan++; addRewards(15, 10, 'Doa Parahyangan'); renderAnnouncementBanner(); } });
+    btnConfirmPrayer.addEventListener('click', () => {
+      closePrayerModal();
+      SFX.exp();
+      if (state.auth && !state.prayerDone && state.auth.role === 'student') {
+        state.prayerDone = true;
+        state.thk.parahyangan++;
+        addRewards(15, 10, 'Doa Parahyangan');
+        renderAnnouncementBanner();
+      }
+    });
 
     document.getElementById('btn-bgm-toggle').addEventListener('click', e => { e.stopPropagation(); BGM.toggle(); });
     document.getElementById('btn-login-bgm').addEventListener('click', e => { e.stopPropagation(); BGM.toggle(); });
@@ -6579,6 +6583,10 @@
         renderAnnouncementBanner(); renderHUD(); renderAtpStepsGrid(); renderVideosTab(); renderPetTab(); renderShop(); renderLeaderboard(); renderPalemahan(); renderTeacherDashboard();
       }
       checkDedicatedAdminRoute();
+      const _saScr = document.getElementById('superadmin-login-screen');
+      if (!_saScr || _saScr.classList.contains('hidden')) {
+        openPrayerModal();
+      }
       const btnSync = document.getElementById('btn-cloud-sync');
       if (btnSync) {
         btnSync.addEventListener('click', async () => {
